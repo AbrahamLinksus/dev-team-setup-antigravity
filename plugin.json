@@ -1,0 +1,26 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "dev-team-setup",
+  "displayName": "Dev Team",
+  "version": "1.2.0",
+  "description": "/devteam: interviews you into a spec, designs the system, picks a team of subagents, builds task by task with your approval at every step, and hands over as-built docs.",
+  "logo": "assets/icon.png",
+  "suggestedPrompts": [
+    "/devteam a habit tracker I can use on my phone",
+    "/devteam an API that summarizes support tickets with an LLM",
+    "/devteam resume my-repo-name"
+  ],
+  "author": {
+    "name": "Jake Roberts"
+  },
+  "homepage": "https://github.com/AbrahamLinksus/dev-team-setup",
+  "repository": "https://github.com/AbrahamLinksus/dev-team-setup",
+  "license": "MIT",
+  "keywords": [
+    "subagents",
+    "project-setup",
+    "dev-team",
+    "ai-engineering",
+    "data-science"
+  ]
+}
